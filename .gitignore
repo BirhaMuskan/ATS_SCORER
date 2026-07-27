@@ -1,0 +1,33 @@
+# Environment Files
+.env
+.env.*
+
+# Build Folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Node Modules (agar frontend bhi hai)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Publish
+publish/
+
+myvenv/
+venv/
+.venv/
+__pycache__/
+*.pyc
