@@ -74,6 +74,11 @@ You need:
 
 The Streamlit frontend also reads Supabase config from `frontend/.streamlit/secrets.toml`. Copy `secrets.toml.example` to `secrets.toml` and fill it in.
 
+Create this table in your supabase:
+
+<img width="933" height="348" alt="image" src="https://github.com/user-attachments/assets/7297e99c-b1d9-4deb-9052-fff714094e93" />
+
+
 ### 4. Run the backend
 
 From the project root:
